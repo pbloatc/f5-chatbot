@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agencia F5 — Asistente de Ventas IA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="chat-container">
+    <header class="chat-header">
+      <div class="avatar">F5</div>
+      <div class="header-info">
+        <h1>Agencia F5</h1>
+        <span class="status"><span class="dot"></span>Empleado IA en línea</span>
+      </div>
+      <button id="reset-btn" title="Reiniciar conversación" aria-label="Reiniciar chat">↺</button>
+    </header>
+
+    <section id="chat-messages" class="chat-messages" aria-live="polite">
+      <div class="message bot">
+        ¡Hola! Soy el Empleado IA de Ventas de Agencia F5 👋 Pregúntame sobre precios, cómo funciona o cómo aplicarlo a tu negocio.
+      </div>
+    </section>
+
+    <form id="chat-form" class="chat-input-area">
+      <input
+        type="text"
+        id="user-input"
+        placeholder="Escribe tu mensaje..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="send-btn" aria-label="Enviar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+        </svg>
+      </button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
