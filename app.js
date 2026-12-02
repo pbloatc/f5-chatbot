@@ -1,4 +1,4 @@
-const WEBHOOK_URL = "YOUR_N8N_WEBHOOK_URL"; // e.g. https://n8n.yourdomain.com/webhook/agencia-f5-chat
+const WEBHOOK_URL = "https://gladly-backside-carded.ngrok-free.dev/webhook/agencia-f5-chat"; // e.g. https://n8n.yourdomain.com/webhook/agencia-f5-chat
 
 const chatMessages = document.getElementById("chat-messages");
 const chatForm = document.getElementById("chat-form");
